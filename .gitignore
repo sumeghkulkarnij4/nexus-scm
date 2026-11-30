@@ -1,0 +1,54 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+backend/.venv/
+env/
+
+# Python caches & testing
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+nexus_scm.db
+*.log
+logs/
+
+# Model artifacts & temp files
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pt
+tmp/
+temp/
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
